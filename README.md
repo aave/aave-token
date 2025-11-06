@@ -111,7 +111,7 @@ The Solidity code in this repository has undergone 2 traditional smart contracts
 
 ## Credits
 
-For the proxy-related contracts, we have used the implementation of our friend from [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-sdk/).
+For the proxy related contracts, we have used the implementation of our friend from [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-sdk/).
 
 ## License
 
